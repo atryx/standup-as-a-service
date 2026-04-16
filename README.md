@@ -1,4 +1,4 @@
-<!-- GitAds-Verify: PLACEHOLDER_VERIFY_CODE -->
+<!-- GitAds-Verify: VNYGXK7PRQXJG6AGELEKVB6I9KXNYW4F -->
 
 # 🎤 Standup-as-a-Service
 
