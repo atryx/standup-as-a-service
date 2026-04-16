@@ -1,0 +1,302 @@
+[
+  {
+    "text": "Waiting on design team for updated mockups",
+    "roles": ["frontend", "fullstack", "mobile"],
+    "vibes": ["startup", "corporate", "agile-cult"],
+    "moods": ["motivated", "burned-out"]
+  },
+  {
+    "text": "PR review is pending from platform team",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["motivated", "passive-aggressive"]
+  },
+  {
+    "text": "Blocked on API contract finalization",
+    "roles": ["frontend", "backend", "fullstack"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["motivated", "burned-out"]
+  },
+  {
+    "text": "Waiting for staging environment to be provisioned",
+    "roles": ["devops", "backend", "fullstack"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["motivated", "passive-aggressive"]
+  },
+  {
+    "text": "Need access credentials for the production database",
+    "roles": ["backend", "data", "devops"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["first-day", "motivated"]
+  },
+  {
+    "text": "Dependency upgrade broke three downstream services",
+    "roles": ["backend", "devops", "fullstack"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Waiting on legal to approve the third-party SDK",
+    "roles": ["mobile", "frontend", "backend"],
+    "vibes": ["corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "SSL certificate expired over the weekend and nobody noticed",
+    "roles": ["devops", "backend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Blocked on QA — they found 47 new bugs yesterday",
+    "roles": ["frontend", "backend", "fullstack", "mobile"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "Waiting for the product owner to decide which of the five conflicting requirements is correct",
+    "roles": ["fullstack", "frontend", "backend"],
+    "vibes": ["corporate", "agile-cult", "chaotic"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "VPN keeps disconnecting every 11 minutes",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile"],
+    "vibes": ["remote", "corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "The shared dev database has someone else's test data corrupting my queries",
+    "roles": ["backend", "data", "fullstack"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "The CI pipeline has been broken since before I joined",
+    "roles": ["devops", "backend", "fullstack"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "lying", "first-day"]
+  },
+  {
+    "text": "Waiting for someone to explain what microservices actually means",
+    "roles": ["intern", "first-day", "fullstack"],
+    "vibes": ["startup", "corporate", "chaotic"],
+    "moods": ["first-day", "lying"]
+  },
+  {
+    "text": "My blocker is that I mass-accepted all meeting invites and now I have zero coding time",
+    "roles": ["fullstack", "backend", "frontend", "manager"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Can't reproduce the bug because it only happens when Mercury is in retrograde",
+    "roles": ["frontend", "backend", "fullstack", "mobile"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["lying", "burned-out"]
+  },
+  {
+    "text": "Blocked by a 400-comment PR review thread that has devolved into a tabs vs spaces debate",
+    "roles": ["frontend", "backend", "fullstack"],
+    "vibes": ["chaotic", "agile-cult"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Slack is down, so technically nothing is blocked because nobody can ask me for anything",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile", "manager", "intern"],
+    "vibes": ["remote", "chaotic", "startup"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "I wrote the code but I'm scared to push it",
+    "roles": ["intern", "frontend", "backend"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["first-day", "motivated", "lying"]
+  },
+  {
+    "text": "The person who wrote this code left the company and took all institutional knowledge with them",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["startup", "chaotic", "corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Docker image builds take 45 minutes and I keep forgetting to start them before lunch",
+    "roles": ["devops", "backend", "fullstack"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "My local environment works differently than everyone else's and at this point I'm afraid to ask why",
+    "roles": ["frontend", "backend", "fullstack", "intern"],
+    "vibes": ["chaotic", "startup", "remote"],
+    "moods": ["lying", "first-day", "burned-out"]
+  },
+  {
+    "text": "I accidentally approved a PR without reading it and now I'm invested in its success",
+    "roles": ["backend", "fullstack", "frontend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "The Jira board has more swim lanes than an Olympic pool and I can't find my tickets",
+    "roles": ["frontend", "backend", "fullstack", "mobile", "manager"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "I deployed on Friday and now I'm living with the consequences",
+    "roles": ["devops", "backend", "fullstack"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "passive-aggressive", "lying"]
+  },
+  {
+    "text": "My cat sat on my keyboard and mass-assigned all tickets to me",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile"],
+    "vibes": ["remote", "chaotic"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "The sprint ended but the work didn't get the memo",
+    "roles": ["frontend", "backend", "fullstack", "mobile"],
+    "vibes": ["agile-cult", "corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Awaiting stakeholder alignment on the go-forward strategy",
+    "roles": ["manager", "fullstack", "backend"],
+    "vibes": ["corporate"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "Pending cross-functional synergy review with the innovation pod",
+    "roles": ["manager", "fullstack"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["lying", "overachiever"]
+  },
+  {
+    "text": "Waiting for executive buy-in on the revised roadmap for the roadmap",
+    "roles": ["manager", "fullstack", "backend"],
+    "vibes": ["corporate"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Blocked pending alignment on the OKRs that define the KPIs for the Q3 deliverables",
+    "roles": ["manager", "fullstack"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["lying", "overachiever", "passive-aggressive"]
+  },
+  {
+    "text": "Need to circle back with the tiger team on the sunset plan for the legacy platform",
+    "roles": ["manager", "backend", "devops"],
+    "vibes": ["corporate"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "The committee to decide who joins the committee has not yet convened",
+    "roles": ["manager", "fullstack", "backend"],
+    "vibes": ["corporate"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Scheduling a meeting to discuss reducing the number of meetings",
+    "roles": ["manager", "frontend", "backend", "fullstack"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Existential dread",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile", "manager", "intern"],
+    "vibes": ["startup", "corporate", "remote", "chaotic", "agile-cult"],
+    "moods": ["burned-out", "last-day"]
+  },
+  {
+    "text": "The code works on my machine and I refuse to investigate further",
+    "roles": ["frontend", "backend", "fullstack", "mobile"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "lying", "passive-aggressive"]
+  },
+  {
+    "text": "Nothing is blocked, everything is blocked, we are all blocked",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile", "manager", "intern"],
+    "vibes": ["chaotic", "startup", "remote"],
+    "moods": ["burned-out", "last-day", "passive-aggressive"]
+  },
+  {
+    "text": "I have mass-achieved inbox zero by selecting all and archiving without reading",
+    "roles": ["manager", "fullstack", "backend"],
+    "vibes": ["corporate", "chaotic", "remote"],
+    "moods": ["burned-out", "last-day", "lying"]
+  },
+  {
+    "text": "The real blocker was the friends we made along the way",
+    "roles": ["frontend", "backend", "fullstack", "intern"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "last-day", "lying"]
+  },
+  {
+    "text": "I am blocked by the heat death of the universe which will render all code meaningless",
+    "roles": ["backend", "fullstack", "data"],
+    "vibes": ["chaotic"],
+    "moods": ["burned-out", "last-day"]
+  },
+  {
+    "text": "My task depends on a service that depends on a service that depends on the service I'm building",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "I've been in a meeting about this blocker for so long that the blocker has become the meeting",
+    "roles": ["manager", "fullstack", "backend", "frontend"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Consciousness",
+    "roles": ["frontend", "backend", "fullstack", "devops", "data", "mobile", "manager", "intern"],
+    "vibes": ["chaotic"],
+    "moods": ["burned-out", "last-day"]
+  },
+  {
+    "text": "I mass-rebased and now git log reads like abstract poetry",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "The tests pass but only if you don't look at them directly",
+    "roles": ["frontend", "backend", "fullstack", "mobile"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["lying", "burned-out"]
+  },
+  {
+    "text": "No blockers, just vibes",
+    "roles": ["frontend", "backend", "fullstack", "mobile", "intern"],
+    "vibes": ["startup", "chaotic", "remote"],
+    "moods": ["lying", "last-day", "first-day"]
+  },
+  {
+    "text": "I mass-subscribed to every Confluence notification and now I know everything and nothing",
+    "roles": ["manager", "fullstack", "intern"],
+    "vibes": ["corporate", "chaotic"],
+    "moods": ["overachiever", "burned-out"]
+  },
+  {
+    "text": "Blocked on figuring out which of the 14 Slack channels is the right one to ask in",
+    "roles": ["intern", "frontend", "backend", "fullstack"],
+    "vibes": ["startup", "remote", "chaotic"],
+    "moods": ["first-day", "burned-out"]
+  },
+  {
+    "text": "I mass-automated everything and now I'm blocked by my own automation",
+    "roles": ["devops", "backend", "fullstack", "data"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["overachiever", "burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "The intern mass-deleted the staging branch and honestly I respect the energy",
+    "roles": ["devops", "backend", "fullstack", "manager"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["burned-out", "last-day", "passive-aggressive"]
+  }
+]

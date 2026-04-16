@@ -1,0 +1,35 @@
+{
+  "name": "standup-as-a-service",
+  "version": "1.0.0",
+  "description": "A lightweight API that generates realistic developer standup meeting updates. Because 'I continued working on the same thing' needs 47 different ways to be said.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "jest --verbose",
+    "lint": "eslint src/ api/ test/"
+  },
+  "keywords": [
+    "standup",
+    "api",
+    "developer-humor",
+    "standup-meeting",
+    "excuse-generator",
+    "expressjs"
+  ],
+  "author": "atryx",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Standup-as-a-Service",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "postCreateCommand": "npm install"
+}

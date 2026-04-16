@@ -1,0 +1,482 @@
+[
+  {
+    "text": "Will be diving into the payment gateway integration and hoping Stripe's docs haven't changed overnight.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["startup"],
+    "moods": ["motivated"]
+  },
+  {
+    "text": "Same thing as yesterday. Probably. Who knows anymore.",
+    "roles": ["frontend", "backend", "fullstack"],
+    "vibes": ["remote", "corporate"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Synergizing sprint velocity across parallel workstreams to maximize throughput alignment.",
+    "roles": ["manager"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["overachiever"]
+  },
+  {
+    "text": "Planning to mass-approve all remaining PRs before anyone notices I haven't read them.",
+    "roles": ["fullstack", "backend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["lying", "burned-out"]
+  },
+  {
+    "text": "Going to finally fix that 'temporary' workaround from 2019.",
+    "roles": ["fullstack", "backend"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["passive-aggressive", "motivated"]
+  },
+  {
+    "text": "Continuing work on the user authentication flow. Should be done by EOD.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["motivated"]
+  },
+  {
+    "text": "Debugging that CSS issue where the button is 2px off on Safari. Hour 14.",
+    "roles": ["frontend", "fullstack"],
+    "vibes": ["remote"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Migrating the remaining microservices to the new Kubernetes cluster.",
+    "roles": ["devops", "backend"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["motivated"]
+  },
+  {
+    "text": "Going to spend the day in meetings about meetings that could have been emails about Slack messages.",
+    "roles": ["manager", "fullstack"],
+    "vibes": ["corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Training the model on the new dataset. Praying to the GPU gods.",
+    "roles": ["data", "backend"],
+    "vibes": ["startup", "remote"],
+    "moods": ["motivated", "lying"]
+  },
+  {
+    "text": "Will be implementing the new design system components that Figma says are 'simple'.",
+    "roles": ["frontend", "mobile"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["passive-aggressive"]
+  },
+  {
+    "text": "Today I'm going to learn what everyone on this team actually does.",
+    "roles": ["intern", "manager"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["first-day"]
+  },
+  {
+    "text": "Automating myself out of a job. The pipeline will be fully self-healing by Friday.",
+    "roles": ["devops"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["overachiever", "last-day"]
+  },
+  {
+    "text": "Writing unit tests for code I wrote six months ago and no longer understand.",
+    "roles": ["backend", "fullstack", "frontend"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Leveraging AI-driven paradigm shifts to unlock next-gen value propositions in our data mesh.",
+    "roles": ["manager", "data"],
+    "vibes": ["corporate"],
+    "moods": ["lying", "overachiever"]
+  },
+  {
+    "text": "Picking up the ticket nobody else wanted. Again.",
+    "roles": ["fullstack", "backend", "frontend"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Setting up my dev environment. Yes, still. It's day three.",
+    "roles": ["intern", "fullstack"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["first-day"]
+  },
+  {
+    "text": "Refactoring the entire state management layer because I saw a tweet about it.",
+    "roles": ["frontend", "fullstack"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["motivated", "overachiever"]
+  },
+  {
+    "text": "Will be on-call, so mostly just staring at Grafana dashboards and breathing.",
+    "roles": ["devops", "backend"],
+    "vibes": ["remote", "corporate"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Writing documentation. No, seriously. I'm actually doing it this time.",
+    "roles": ["fullstack", "backend", "devops"],
+    "vibes": ["remote", "startup"],
+    "moods": ["lying", "motivated"]
+  },
+  {
+    "text": "Orchestrating a cross-functional alignment workshop to recalibrate our agile ceremonies.",
+    "roles": ["manager"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["overachiever"]
+  },
+  {
+    "text": "Pushing the feature flag for dark mode. The one we've been 'almost done' with for 4 sprints.",
+    "roles": ["frontend", "fullstack"],
+    "vibes": ["agile-cult", "corporate"],
+    "moods": ["passive-aggressive"]
+  },
+  {
+    "text": "Deleting code. Lots of it. Best code is no code.",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["motivated", "last-day"]
+  },
+  {
+    "text": "Building the data pipeline that will definitely not break at 3 AM this time.",
+    "roles": ["data", "devops", "backend"],
+    "vibes": ["startup"],
+    "moods": ["lying", "motivated"]
+  },
+  {
+    "text": "Today I plan to understand the codebase. Tomorrow I plan to cry.",
+    "roles": ["intern", "frontend", "backend"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["first-day"]
+  },
+  {
+    "text": "Finishing the API endpoints for the mobile team. They needed them yesterday.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["burned-out", "motivated"]
+  },
+  {
+    "text": "Converting the app to TypeScript. One 'any' type at a time.",
+    "roles": ["frontend", "fullstack"],
+    "vibes": ["startup", "remote"],
+    "moods": ["passive-aggressive", "burned-out"]
+  },
+  {
+    "text": "Facilitating a blameless postmortem for the incident I definitely caused.",
+    "roles": ["devops", "backend"],
+    "vibes": ["corporate", "chaotic"],
+    "moods": ["lying"]
+  },
+  {
+    "text": "Implementing the feature the PM described using only hand gestures and vibes.",
+    "roles": ["frontend", "fullstack", "mobile"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["passive-aggressive"]
+  },
+  {
+    "text": "Deploying to production. On a Friday. You're welcome.",
+    "roles": ["devops", "fullstack", "backend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["overachiever", "last-day"]
+  },
+  {
+    "text": "Reviewing the 47 Dependabot PRs I've been ignoring since January.",
+    "roles": ["fullstack", "devops", "backend"],
+    "vibes": ["remote", "startup"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "I'll be spending my day making the loading spinner 'feel' right. It's an art.",
+    "roles": ["frontend", "mobile"],
+    "vibes": ["startup"],
+    "moods": ["motivated", "overachiever"]
+  },
+  {
+    "text": "Pivoting our cloud-native strategy to embrace a serverless-first, event-driven architecture.",
+    "roles": ["devops", "backend", "manager"],
+    "vibes": ["corporate"],
+    "moods": ["overachiever", "lying"]
+  },
+  {
+    "text": "Fighting with CORS. Day unknown. Time has lost meaning.",
+    "roles": ["frontend", "fullstack", "backend"],
+    "vibes": ["remote", "startup"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Onboarding! Reading through the wiki that was last updated in 2021.",
+    "roles": ["intern", "fullstack"],
+    "vibes": ["corporate"],
+    "moods": ["first-day", "passive-aggressive"]
+  },
+  {
+    "text": "Building a Terraform module to provision infrastructure we might need someday.",
+    "roles": ["devops"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["overachiever", "motivated"]
+  },
+  {
+    "text": "Attending sprint planning, sprint review, sprint retro, and somehow also sprinting.",
+    "roles": ["fullstack", "frontend", "backend"],
+    "vibes": ["agile-cult", "corporate"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Making the mobile app work on a screen size that shouldn't exist but apparently does.",
+    "roles": ["mobile", "frontend"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Creating a comprehensive knowledge transfer document. My last day is tomorrow.",
+    "roles": ["fullstack", "backend", "devops"],
+    "vibes": ["corporate"],
+    "moods": ["last-day"]
+  },
+  {
+    "text": "Rewriting the entire module from scratch because git blame said it was me all along.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["chaotic", "remote"],
+    "moods": ["passive-aggressive", "motivated"]
+  },
+  {
+    "text": "Cleaning up the Jira board. Closing tickets by mass-moving them to 'Won't Fix'.",
+    "roles": ["manager", "fullstack"],
+    "vibes": ["chaotic", "agile-cult"],
+    "moods": ["burned-out", "last-day"]
+  },
+  {
+    "text": "Investigating why the nightly batch job has been silently failing for two weeks.",
+    "roles": ["data", "devops", "backend"],
+    "vibes": ["corporate", "remote"],
+    "moods": ["passive-aggressive"]
+  },
+  {
+    "text": "Integrating the third-party SDK that has no documentation and a dead GitHub repo.",
+    "roles": ["mobile", "fullstack", "backend"],
+    "vibes": ["startup"],
+    "moods": ["burned-out", "motivated"]
+  },
+  {
+    "text": "Gonna mass-rename variables to something more 'enterprise-ready'.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["corporate"],
+    "moods": ["passive-aggressive", "lying"]
+  },
+  {
+    "text": "Driving holistic stakeholder engagement through iterative feedback loops.",
+    "roles": ["manager"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["lying", "overachiever"]
+  },
+  {
+    "text": "Working on the feature that got re-prioritized for the fourth time this week.",
+    "roles": ["frontend", "backend", "fullstack"],
+    "vibes": ["agile-cult", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Building a dashboard to monitor the dashboard that monitors our dashboards.",
+    "roles": ["devops", "data", "fullstack"],
+    "vibes": ["corporate", "chaotic"],
+    "moods": ["passive-aggressive", "overachiever"]
+  },
+  {
+    "text": "Gonna try to understand the 600-line regex in the validation module.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["remote"],
+    "moods": ["burned-out", "first-day"]
+  },
+  {
+    "text": "Shadowing the senior dev who types faster than I can read.",
+    "roles": ["intern"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["first-day", "motivated"]
+  },
+  {
+    "text": "Optimizing database queries. Found one doing a full table scan in prod since launch.",
+    "roles": ["backend", "data", "fullstack"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["motivated", "passive-aggressive"]
+  },
+  {
+    "text": "Adding observability to the service that's been running on trust and good vibes.",
+    "roles": ["devops", "backend"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["motivated"]
+  },
+  {
+    "text": "Pair programming with ChatGPT because my actual pair is in a different timezone.",
+    "roles": ["fullstack", "frontend", "backend"],
+    "vibes": ["remote", "chaotic"],
+    "moods": ["lying", "burned-out"]
+  },
+  {
+    "text": "Implementing SSO. Because apparently 'just use Google login' wasn't enterprise enough.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["corporate"],
+    "moods": ["passive-aggressive", "motivated"]
+  },
+  {
+    "text": "Running the data migration script on prod. Already cleared my browser history.",
+    "roles": ["data", "devops", "backend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["lying", "burned-out"]
+  },
+  {
+    "text": "Unblocking myself by reading Stack Overflow answers from 2014.",
+    "roles": ["fullstack", "frontend", "intern"],
+    "vibes": ["remote", "startup"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Presenting my proof of concept that accidentally became the production system.",
+    "roles": ["fullstack", "backend"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "Going to set up proper CI/CD instead of the shell script Dave wrote in 2017.",
+    "roles": ["devops", "fullstack"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["motivated", "passive-aggressive"]
+  },
+  {
+    "text": "Making responsive breakpoints work. Turns out 'works on my machine' isn't a breakpoint.",
+    "roles": ["frontend", "mobile"],
+    "vibes": ["startup", "remote"],
+    "moods": ["burned-out", "motivated"]
+  },
+  {
+    "text": "Cataloguing our tech debt. Need a bigger spreadsheet.",
+    "roles": ["fullstack", "backend", "manager"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["passive-aggressive", "overachiever"]
+  },
+  {
+    "text": "Unlocking transformative synergies by aligning our DevOps maturity model with OKRs.",
+    "roles": ["manager", "devops"],
+    "vibes": ["corporate", "agile-cult"],
+    "moods": ["lying"]
+  },
+  {
+    "text": "Adding feature flags so we can turn things off when they inevitably break.",
+    "roles": ["backend", "fullstack", "devops"],
+    "vibes": ["startup"],
+    "moods": ["motivated", "lying"]
+  },
+  {
+    "text": "I'll be fixing the flaky test that passes locally but fails in CI 60% of the time.",
+    "roles": ["fullstack", "backend", "devops"],
+    "vibes": ["corporate", "remote"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Writing my first pull request! Should I include the 47 files I changed?",
+    "roles": ["intern"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["first-day", "motivated"]
+  },
+  {
+    "text": "Today is my last day so I'm adding comments to all the code I wrote with no comments.",
+    "roles": ["fullstack", "backend"],
+    "vibes": ["startup", "corporate"],
+    "moods": ["last-day", "passive-aggressive"]
+  },
+  {
+    "text": "Completing the accessibility audit. Turns out screen readers don't like div soup.",
+    "roles": ["frontend", "fullstack"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["motivated", "passive-aggressive"]
+  },
+  {
+    "text": "Watching a Kubernetes cluster heal itself while pretending I planned for that.",
+    "roles": ["devops"],
+    "vibes": ["chaotic", "remote"],
+    "moods": ["lying"]
+  },
+  {
+    "text": "Trying to reproduce the bug that only happens when Mercury is in retrograde.",
+    "roles": ["fullstack", "backend", "mobile"],
+    "vibes": ["chaotic", "remote"],
+    "moods": ["burned-out"]
+  },
+  {
+    "text": "Moving our entire ETL from cron jobs to Airflow. What could go wrong?",
+    "roles": ["data", "devops"],
+    "vibes": ["startup", "chaotic"],
+    "moods": ["motivated", "overachiever"]
+  },
+  {
+    "text": "Attending back-to-back ceremonies then doing actual work between 5 PM and midnight.",
+    "roles": ["fullstack", "frontend", "backend"],
+    "vibes": ["agile-cult", "remote"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Containerizing the legacy monolith. Step one: figuring out what it actually does.",
+    "roles": ["devops", "backend"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["motivated"]
+  },
+  {
+    "text": "Closing out the sprint by marking incomplete stories as 'carried over'. Agile!",
+    "roles": ["manager", "fullstack"],
+    "vibes": ["agile-cult", "corporate"],
+    "moods": ["lying", "passive-aggressive"]
+  },
+  {
+    "text": "Building the analytics dashboard nobody asked for but everyone will love.",
+    "roles": ["data", "frontend", "fullstack"],
+    "vibes": ["startup"],
+    "moods": ["overachiever", "motivated"]
+  },
+  {
+    "text": "Answering 'quick questions' in Slack all day and calling it collaboration.",
+    "roles": ["fullstack", "backend", "frontend"],
+    "vibes": ["remote", "corporate"],
+    "moods": ["burned-out", "lying"]
+  },
+  {
+    "text": "Upgrading Node.js by three major versions because YOLO and we have tests. Probably.",
+    "roles": ["fullstack", "devops", "backend"],
+    "vibes": ["chaotic", "startup"],
+    "moods": ["overachiever", "lying"]
+  },
+  {
+    "text": "Implementing push notifications on iOS. Praying to the Apple review gods.",
+    "roles": ["mobile"],
+    "vibes": ["startup"],
+    "moods": ["motivated", "burned-out"]
+  },
+  {
+    "text": "Rearchitecting our microservices into a modular monolith because the wheel has turned.",
+    "roles": ["backend", "fullstack"],
+    "vibes": ["corporate", "startup"],
+    "moods": ["passive-aggressive", "motivated"]
+  },
+  {
+    "text": "De-risking our innovation portfolio by stress-testing scalability heuristics.",
+    "roles": ["manager", "data"],
+    "vibes": ["corporate"],
+    "moods": ["lying", "overachiever"]
+  },
+  {
+    "text": "Removing the TODO comments that have become existential cries for help.",
+    "roles": ["fullstack", "backend", "frontend"],
+    "vibes": ["remote", "startup"],
+    "moods": ["burned-out", "passive-aggressive"]
+  },
+  {
+    "text": "Setting up my IDE, plugins, themes, fonts, and terminal. Productive day ahead.",
+    "roles": ["intern", "fullstack"],
+    "vibes": ["remote", "startup"],
+    "moods": ["first-day", "lying"]
+  },
+  {
+    "text": "Wiring up the ML model to the API. Latency target is 200ms. Currently at 4 seconds.",
+    "roles": ["data", "backend"],
+    "vibes": ["startup"],
+    "moods": ["motivated", "burned-out"]
+  }
+]

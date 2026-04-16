@@ -1,0 +1,37 @@
+[
+  {
+    "mood": "motivated",
+    "emoji": "🚀",
+    "description": "Just had coffee and a 1:1 that didn't get cancelled"
+  },
+  {
+    "mood": "burned-out",
+    "emoji": "🫠",
+    "description": "Running on caffeine and spite"
+  },
+  {
+    "mood": "lying",
+    "emoji": "🤥",
+    "description": "Yesterday's standup was a work of fiction"
+  },
+  {
+    "mood": "overachiever",
+    "emoji": "🏆",
+    "description": "Already mass-completed next sprint's tickets at 9am"
+  },
+  {
+    "mood": "first-day",
+    "emoji": "🐣",
+    "description": "Where is the bathroom and what is Kubernetes"
+  },
+  {
+    "mood": "last-day",
+    "emoji": "🏖️",
+    "description": "Approving every PR with 'LGTM' and meaning it spiritually"
+  },
+  {
+    "mood": "passive-aggressive",
+    "emoji": "🙃",
+    "description": "Per my last Slack message that you clearly didn't read"
+  }
+]
