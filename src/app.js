@@ -1,21 +1,11 @@
 const express = require('express');
 const cors = require('cors');
-const rateLimit = require('express-rate-limit');
 const { generateStandup, generateRandomField, validateParams, VALID_ROLES, VALID_MOODS, VALID_VIBES } = require('./generator');
 
 const app = express();
 
 app.use(cors());
 app.use(express.json());
-
-const limiter = rateLimit({
-  windowMs: 60 * 1000,
-  max: 120,
-  standardHeaders: true,
-  legacyHeaders: false,
-  message: { error: 'Too many requests. Limit: 120 per minute.' },
-});
-app.use(limiter);
 
 app.get('/standup', (req, res) => {
   const { role, mood, vibe } = req.query;
